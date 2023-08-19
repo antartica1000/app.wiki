@@ -1,0 +1,1 @@
+Copyright © Antartica.Org
